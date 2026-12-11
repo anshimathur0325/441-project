@@ -1,0 +1,68 @@
+Timestamp,Full Name,Age,University,Major,Gender,Academic_Level,Study_Hours_Per_Day_Total,Study_Hours_Per_Day_Outside_Class,Attendance_Hours_Per_Day,Social_Media_Hours_Per_Day,Video_Game_Hours_Per_Day,Sleep_Hours_Per_Day,Screen_Hours_Per_Day,Physical_Activity_Per_Day,Caffeine_Mg_Per_Day,Part-Time_Job,Internet_Connection_Quality,Mental_Wellness_Score,Focus_Score,Burn-Out_Score,Productivity_Score,Most_Recent_Major-Related_Exam_Score,Letter_Grade,Stress_Level
+11/23/2026 15:42:59,laurenj6,21,University of Illinois Urbana-Champaign,,Female,Undergraduate,2,1,4,4,0,9,8,30,100,Yes,Excellent,65,40,90,50,96,A,High
+11/23/2026 15:43:08,Brennen Becker,20,University of Illinois Urbana-Champaign,Philosophy,Male,Undergraduate,5,2,2.6,1,0,6,5,45,0,No,Good,78,65,75,75,100,A,Moderate
+11/23/2026 15:43:18,lw35,20,University of Illinois Urbana Champaign,,Female,Undergraduate,9,5,4,3,0,7,14,60,0,No,Good,70,88,65,88,78,C,Moderate
+11/23/2026 15:45:23,evamp2,20,university of illinois urbana-champaign,,Female,Undergraduate,8,5,3,3,1,7.5,11,60,200,No,Good,85,90,90,85,85,B,High
+11/23/2026 15:53:43,Abby Zayas,21,Monmouth College,,Female,Undergraduate,3,2,9,2,0,7,5,60,80,Yes,Good,80,80,70,70,93,A,Moderate
+11/23/2026 15:58:56,Abby Bettcher,20,University of Illinois Urbana-Champaign,,Female,Undergraduate,2,1,1,4,3,7,10,60,200,Yes,Excellent,74,97,0,49,85.3,B,Low
+11/23/2026 15:59:40,Lauren Staller,19,University of Illinois,,Female,Undergraduate,7,4,3,4.5,0,8,11,35,60,No,Excellent,90,50,70,60,40,F,Moderate
+11/23/2026 15:59:54,Julianne Kowalczyk ,19,University of Illinois in Urbana-Champaign,,Female,Undergraduate,40,28,11,4,0,7,9,30,200,No,Average,90,75,40,80,92,A,Low
+11/23/2026 16:01:18,Emmaline Smitley,18,UIUC,,Female,Undergraduate,9,5,4,4,0,8,10,60,0,No,Average,70,70,35,55,94,A,Low
+11/23/2026 16:03:03,Ally Stedman,20,University of Illinois at Urbana-Champaign,,Female,Undergraduate,5,2,5,3,1,7,8,45,42,Yes,Average,70,55,40,30,97,A,Low
+11/23/2026 16:21:01,Alfonso De La Rosa ,20,UIUC ,Systems Engineering,Male,Undergraduate,6,3,3,2,0,6,7,40,200,No,Excellent,70,75,78,55,71,C,Moderate
+11/23/2026 16:24:43,Amy Lendi,19,UIUC ,,Female,Undergraduate,8.5,4,4,1.5,0.25,8,7,15,120,Yes,Good,45,60,60,70,78,C,Moderate
+11/23/2026 16:33:32,Mikhayla Solomon,18,Azusa Pacific University,,Female,Undergraduate,2,1,2.5,2,0.5,7.5,14,30,0,No,Average,50,60,75,60,78,C,Moderate
+11/23/2026 16:50:13,sidney morin,19,university of illinois urbana champaign,,Female,Undergraduate,4,2,3.5,3,0,7,8,60,100,No,Average,80,50,55,30,91,A,Moderate
+11/23/2026 17:06:12,Grace Rhodes,20,University of Illinois Urbana Champaign,Journalism,Female,Undergraduate,3,2,4,5,2,6,8,70,200,No,Good,70,60,30,20,90,A,Low
+11/23/2026 17:17:35,Nadia Fabian,21,Ohio Northern University ,Mechanical Engineering ,Female,Undergraduate,6,4,4,2,0,6,2.5,60,200,Yes,Average,65,50,85,50,74.3,C,High
+11/23/2026 17:20:02,Abigail Belizario,21,University of Illinois at Urbana-Champaign,Molecular and Cellular Biology,Female,Undergraduate,6,4,2,4,0,7,10,60,95,No,Good,85,70,75,60,82,B,Moderate
+11/23/2026 17:20:43,Khushi Jain,19,University of Illinois Urbana Champaign,Systems Engineering and Design,Female,Undergraduate,8,6,4,2,1,6,10,30,150,No,Good,75,75,60,50,73,C,Moderate
+11/23/2026 17:23:29,Liam Kallister ,21,UIUC,Civil Engineering,Male,Undergraduate,10,7,3,3,0,7,10,100,0,No,Good,90,80,70,75,93,A,Moderate
+11/23/2026 17:35:45,Jonathan Davis,20,University of Illinois Urbana-Champaign,Urban Studies & Planning,Male,Undergraduate,7,4,3,2,0,7,6,75,150,No,Good,80,40,50,30,95,A,Low
+11/23/2026 18:16:57,Annie Schultz,21,UIUC,NRES,Female,Undergraduate,5,2,5,3,0,4,8,60,0,Yes,Good,46,25,60,20,80,B,Moderate
+11/23/2026 18:28:21,Faithe Streily,20,Millikin University ,Musical theater ,Female,Undergraduate,5,3,4,2,0,8,10,1.5,0,No,Good,85,85,10,89,100,A,Low
+11/23/2026 18:34:32,James Thomson,21,University of Illinois at Urbana Champaign,Chemical Engineering ,Male,Undergraduate,10,5,3,1,2,4,6,60,0,Yes,Good,40,80,75,80,100,A,Moderate
+11/23/2026 19:25:31,Quinn Puralewski ,20,Purdue University ,Social Studies Education ,Male,Undergraduate,8,6,2,3,0,8,9,45,0,No,Excellent,85,75,60,90,96,A,Moderate
+11/23/2026 21:12:57,Olivia Guzman,18,JJC,Undecided ,Female,Undergraduate,3,0,3,6,3,7,9,1,0,Yes,Excellent,70,65,60,80,92.1,A,Moderate
+11/24/2026 1:50:58,angelina yang,20,university of wisconsin madison ,chemical engineering,Female,Undergraduate,9,5,4,3,0.5,7,15,0,0,Yes,Excellent,70,50,100,60,89,B,High
+11/24/2026 1:52:26,Olivia Nayak,20,University of Wisconsin Madison,Computer Science,Female,Undergraduate,9,6,3,2,0.5,6,15,0,0,No,Excellent,80,60,70,70,86.84,B,Moderate
+11/24/2026 1:52:47,Kylie McCarthy,20,University of Wisconsin-Madison,Chemical Engineering,Female,Undergraduate,10,5,5,5,0.5,7,14,0,180,Yes,Excellent,53,41,75,40,77,C,Moderate
+11/24/2026 7:41:50,Ernesto Ochoa,21,University of Illinois Urbana-Champaign,Systems Engineering ,Male,Undergraduate,10,7,3,2,0,6,13,30,0,No,Excellent,65,45,89,40,80,B,High
+11/24/2026 7:50:28,Laasyasri Rangu,21,University of Illinois Urbana Champaign ,Computer science ,Female,Undergraduate,8,4,3,2,0,7,10,60,0,No,Average,68,70,70,68,100,A,Moderate
+11/24/2026 9:11:53,Riya Karkhanis,21,UIUC,Computer Engineering ,Female,Undergraduate,2,12,5,2,0,5,14,20,0,No,Good,80,70,40,75,91,A,Low
+11/24/2026 21:33:37,Avani Mathur,21,Saint Louis University,Neuroscience,Female,Undergraduate,5,3,4,3,0,7,8,60,200,Yes,Excellent,80,60,50,75,90,A,Low
+11/25/2026 8:54:53,Madison Orduno ,20,Wilbur Wright College ,Industrial Engineering ,Female,Undergraduate,10,4,6,3,0,5,15,0,0,Yes,Average,60.1,50,70,80,87,B,Moderate
+11/27/2026 14:50:50,Daniel Vanisko,20,University of Illinois Urbana-Champaign,Accountancy + Data Science,Male,Undergraduate,5,2,3,1,0,7,8.5,30,30,Yes,Good,85,45,60,30,87,B,Moderate
+11/28/2026 13:36:20,Gabi Zunzunegui ,20,uiuc,food science,Female,Undergraduate,5,3,2,6,1,7,8,45,100,No,Excellent,90,80,20,75,95,A,Low
+11/30/2026 15:08:33,Katherine Masters,19,UIUC,Psychology ,Female,Undergraduate,8,4,3,7,0,8,12,30,0,No,Good,65,70,85,75,72.5,C,High
+12/2/2026 17:04:50,Aditi Kumar,21,UIUC,Computer science,Female,Undergraduate,6,4,1,2,0,8,12,0,0,No,Excellent,80,90,20,70,86,B,Low
+12/2/2026 19:54:39,Maryanna Teelucksingh,18,University of Illinois Urbana-Champaign ,Neuroscience ,Female,Undergraduate,9,4,3,0.5,0,8,10,20,0,No,Average,70,75,90,85,95.5,A,High
+12/2/2026 22:01:44,Bruno Sanchez,21,University of Illinois Urbana-Champaign,Financial Planning,Male,Undergraduate,4,3,2,2,2,7,6.5,60,200,Yes,Excellent,80,80,85,75,79,C,High
+12/3/2026 15:27:18,Chase McCarty,19,UIUC,Acting,Male,Undergraduate,2,1,1,2.5,1,7.5,5.7,30,0,No,Average,70,70,70,60,91,A,Moderate
+12/3/2026 19:39:55,Samuel Pluister,21,UIUC,Mechanical Engineering,Male,Undergraduate,7,4,3,1,0,6,6,60,63,No,Good,75,60,80,70,96,A,High
+12/3/2026 20:26:05,Esmé Pelton,21,UIUC,Choral Music Education,Female,Undergraduate,5,2,6,2,0,7,12,30,200,Yes,Excellent,69,69,96,69,96,A,High
+12/5/2026 11:31:26,Ada Liberzon,20,UIUC,music,Female,Undergraduate,7,4,3,1.5,0,8,10,20,80,No,Excellent,80,65,90,75,100,A,High
+12/7/2026 18:21:41,Pranaav Sureshkumar,19,University of Illinois Urbana-Champaign,Computer Science + Bioengineering,Male,Undergraduate,5,2,3,3,2,9,12,60,0,No,Average,75,80,0,50,100,A,Low
+12/7/2026 18:28:13,Andrew Park,21,University of Illinois Urbana-Champaign,Mechanical Engineering,Male,Undergraduate,7,4,3,2,1,8,8,30,0,No,Excellent,65,95,80,95,94,A,High
+12/8/2026 1:13:30,Michael Bauer,19,University of Illinois Urbana Champaign,Computer Engineering,Male,Undergraduate,6,3,3,1,0,8,10,30,0,Yes,Good,84,86,85,82,86,B,High
+12/8/2026 11:36:46,Thomas Bobitz,20,University of Illinois Urbana-Champaign ,"Economics, Statistics ",Male,Undergraduate,7,4,3,4,0,7,10,45,0,No,Excellent,65,85,35,60,92.5,A,Low
+12/9/2026 0:01:15,Dimitry Ermakov ,22,Engineering,Robotics,Male,Postgraduate,3,1,3,4,0,7,5,150,200,No,Good,79,90,60,80,75,C,Moderate
+12/10/2026 13:03:33,Kate Cassidy,20,UIUC,Economics,Female,Undergraduate,7,5,3,2,0,8,9,45,40,Yes,Good,75,70,70,60,90,A,Moderate
+12/10/2026 13:10:38,Victoria Gonzalez,20,UIUC,Chemical Engineering,Female,Undergraduate,6,3,3,1,0,7.5,10,60,30,No,Good,80,70,60,80,75,C,Moderate
+12/10/2026 13:40:45,Emily Castillo ,20,Illinois State University ,Elementary Education ,Female,Undergraduate,2,3.5,1,5,2,7,10,2,80,No,Good,80,80,70,70,75,C,Moderate
+12/10/2026 13:44:02,Alexa Agrelo,20,University of Illinois Urbana-Champaign,Media and Cinema Studies ,Female,Undergraduate,8,4,4.5,2,1,5,4,1,50,Yes,Average,70,50,60,40,96,A,Moderate
+12/10/2026 13:51:01,Saanvi Nallu,18,University of Illinois Urbana Champaign,Mathematics and Computer Science,Female,Undergraduate,7,5,2,3,0,7,9,30,15,No,Good,78,65,40,80,100,A,Low
+12/10/2026 13:59:46,Lucas Galka,20,Purdue University,Aeronautical and Astronautical Engineering,Male,Undergraduate,9,6,3,1.5,0,7,11,75,150,Yes,Excellent,80,70,30,70,89,B,Low
+12/10/2026 14:01:19,Aanika Mishra,21,Ohio Northern University,Mechanical Engineering,Female,Undergraduate,7,4,3,1,2,8,5,30,200,Yes,Good,80,60,50,65,89,B,Low
+12/10/2026 14:03:58,Yashvi Sanam,20,University of Illinois at Urbana-Champaign,Quantiative economics & Econometrics ,Female,Undergraduate,7,5,2,2,0,8,10,30,150,No,Good,70,40,70,75,87,B,Moderate
+12/10/2026 14:15:48,Saumya Agarwal,21,UIUC,CS,Female,Undergraduate,7,5,2,1,1,8,12,30,0,Yes,Good,80,70,85,68,100,A,High
+12/10/2026 14:22:31,Andrea Espino,22,Oakton College,Nursing,Female,Undergraduate,4,2,2,4,0,7,6,0,250,Yes,Good,70,70,50,70,78,C,Low
+12/10/2026 14:36:56,Joshua Celio,20,University of Illinois Urbana Champaign,Systems Engineering and Design,Male,Undergraduate,4,2,4,2,0,5,3,0,95,Yes,Excellent,60,50,75,25,58,F,Moderate
+12/10/2026 14:57:39,Tia Kashyap,21,UIUC,Statistics & Computer Science ,Female,Undergraduate,2,1,0,4,0,9,6,60,200,Yes,Excellent,30,60,30,60,91,A,Low
+12/10/2026 15:04:46,Lauren Okrainec,21,Ohio Northern University ,Mechanical Engineering,Female,Undergraduate,9,5,4,1,0,7,7,60,0,Yes,Excellent,75,90,75,95,93,A,Moderate
+12/10/2026 15:17:00,Disha Dayalan,19,UIUC,Computer Science+Philosophy,Female,Undergraduate,8,4,4,3,0,6.5,10,30,0,No,Good,90,75,40,80,87,B,Low
+12/10/2026 15:56:34,Cecelia Truong,20,UIUC,Molecular & Cellular Biology,Female,Undergraduate,6,4,2,1,0,6,8,30,120,Yes,Average,67,68,80,60,84,B,High
+12/10/2026 16:22:28,Jack Baumgartner ,21,Onu ,Mechanical engineering ,Male,Undergraduate,4,4,4,1,1,8,4,60,100,Yes,Average,80,90,90,85,97,A,High
+12/10/2026 18:45:15,Priya Agrawal,19,UIUC,Computer Science,Female,Undergraduate,6,3,2,3,0,7,6,30,10,No,Excellent,90,85,67,75,100,A,Moderate
+12/10/2026 19:03:04,Rachel Witalis,21,Ohio Northern University,Mechanical Engineering,Female,Undergraduate,13,8,5,0.5,0,6,12,1,0,No,Average,80,90,70,30,100,A,Moderate
+12/10/2026 19:23:31,Naomi Munoz,21,University of Notre Dame,"English; Film, Television, & Theatre",Female,Undergraduate,3,0,3,4,0,6,6,0,400,Yes,Excellent,90,80,30,10,100,A,Low
